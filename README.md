@@ -1,44 +1,86 @@
-# Hi, I'm Yasoda Basnet 👋
 
-### 🎓 Data Engineering Student | Python • SQL • Data Analytics • AI . ML
+# Yasoda Basnet 👋
 
-I'm a Data Engineering student at **Satakunta University of Applied Sciences (SAMK), Finland**, expecting to graduate in 2027.
+**Data Engineering Student @ SAMK, Finland**  
+Python · SQL · Data Analytics · Machine Learning · Software Development
 
-I'm interested in building practical data solutions, working with databases, and exploring how data engineering supports analytics and artificial intelligence.
+I'm currently studying Data Engineering at Satakunta University of Applied Sciences (SAMK), with an expected graduation in 2027.
 
-### 🔧 Technical Skills
+I enjoy working on practical technical problems, from preparing and analyzing data to building machine learning models and software applications. My experience comes from academic projects, independent learning, and collaborative development for a real client.
 
-**Programming:** Python, SQL, C, HTML, CSS
+My main focus is developing strong Python, SQL, and Data Engineering skills for a junior engineering role.
 
-**Data & Analytics:** Pandas, NumPy, Matplotlib, PySpark
+---
 
-**Databases:** MySQL, SQLite, MongoDB
+## 🔨 What I've Built
 
-**Machine Learning:** Scikit-learn, PyTorch, OpenCV
+### Backend & Databases
 
-**Tools:** Git, GitHub, Docker, Jupyter Notebook, VS Code, PyCharm
+**[FastAPI + MongoDB Multi-Container Setup](https://github.com/Yasubst/multi_container_setup_project)**
 
-### 🚀 What I'm Working On
+A containerized application connecting a Python FastAPI service with MongoDB.
 
-- Strengthening my Python and SQL programming skills
-- Learning to build reliable data pipelines
-- Developing practical Data Engineering portfolio projects
-- Improving my understanding of cloud and AI technologies
+- Configured Docker Compose networking and persistent database storage.
+- Implemented API endpoints to test application and database connectivity.
+- Practiced containerization and backend service integration.
 
-### 📂 Selected Project Experience
+`Python` `FastAPI` `MongoDB` `Docker Compose`
 
-- **Data Cleaning with PySpark:** Handling missing values and preparing datasets for analysis
-- **Machine Learning:** Classification and prediction using Python and Scikit-learn
-- **Computer Vision:** Image processing and CNN-based experiments
-- **Web Development:** Collaborative WordPress website development using GitHub
+### Machine Learning & Computer Vision
 
-### 🎯 Career Goal
+**[Knee Osteoarthritis Grading](https://github.com/Yasubst/knee-osteoarthritis-grading)**
 
-To become a skilled Data Engineer and contribute to real-world data projects, with opportunities to specialize in AI and cloud-based solutions.
+Five-class knee X-ray classification using pretrained ResNet18, with stratified cross-validation and model evaluation.
 
-### 🤝 Connect With Me
+`Python` `PyTorch` `ResNet18` `Scikit-learn`
 
-- [LinkedIn](https://www.linkedin.com/in/yasodabasnet)
-- [GitHub](https://github.com/Yasubst)
+**[Knee Image Segmentation Using U-Net](https://github.com/Yasubst/Knee-Image-Segmentation-with-CNNs)**
 
-*Always learning, building, and improving.*
+Tibia segmentation from knee X-rays using a U-Net model. Achieved a mean validation Dice score of 96.07% after post-processing.
+
+`Python` `PyTorch` `U-Net` `OpenCV`
+
+**Chest X-ray Pneumonia Classification**
+
+Binary chest X-ray classification using pretrained ResNet18 and five-fold cross-validation. Achieved 84.29% mean accuracy on an independent test set.
+
+`Python` `PyTorch` `ResNet18` `Scikit-learn`
+
+---
+
+## 💼 Practical Development Experience
+
+### Backbone Tattoo — Client Website
+*SAMK Practical Training | Sep–Dec 2026*
+
+Worked in a student team developing a responsive WordPress website for a real client in Pori, Finland.
+
+My contributions included Finnish homepage translations, aftercare content, responsive styling, mobile navigation, website testing, GitHub collaboration, and project documentation.
+
+**Live website:** [backbonetattoo.fi](https://www.backbonetattoo.fi/)
+
+---
+
+## 🎓 Currently Working On
+
+**Raksa360 — Roofing Calculator (Bachelor's Thesis)**
+
+I'm working on my thesis involving the Raksa360 roofing calculator. My current focus is exploring the existing application, analyzing requirements, and defining the development scope.
+
+The project is ongoing, and I'll update this section as it progresses.
+
+---
+
+## ⚙️ Technologies I've Worked With
+
+**Languages:** Python, SQL, C, HTML, CSS  
+**Data:** Pandas, NumPy, PySpark, Matplotlib  
+**Databases:** MySQL, MongoDB 
+**ML & Computer Vision:** PyTorch, Scikit-learn, OpenCV  
+**Development:** FastAPI, Docker, Docker Compose, Git, GitHub, WordPress
+
+---
+
+## 📫 Connect
+
+[LinkedIn](https://www.linkedin.com/in/yasodabasnet) · [GitHub](https://github.com/Yasubst)
