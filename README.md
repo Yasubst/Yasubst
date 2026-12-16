@@ -40,7 +40,7 @@ Tibia segmentation from knee X-rays using a U-Net model. Achieved a mean validat
 
 `Python` `PyTorch` `U-Net` `OpenCV`
 
-**Chest X-ray Pneumonia Classification**
+**[Chest X-ray Pneumonia Classification](https://github.com/Yasubst/pneumonia-classification.git)**
 
 Binary chest X-ray classification using pretrained ResNet18 and five-fold cross-validation. Achieved 84.29% mean accuracy on an independent test set.
 
